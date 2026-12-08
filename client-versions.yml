@@ -7,7 +7,7 @@ betaJarUrl: "https://github.com/NUTCRACKER-com/checkup/releases/download/client-
 betaNotesEn: "- New: three menu styles World, Glass and Vanilla (mod menu → settings → menu style)"
 betaNotes: "- Neu: drei Menü-Styles World, Glass und Vanilla (Mod-Menü → Einstellungen → Menü-Style)"
 betaLatest: "0.5.90"
-changelogUrl: "https://discord.com/channels/1552692175295217785/1553460931105656956/1574158190910644285"
+changelogUrl: "https://discord.com/channels/1552692175295217785/1553460931105656956/1579905587276283997"
 sha1: "bb4ede3996cefadde0ccdc0a01e4214b56cf38ee"
 jarUrl: "https://github.com/NUTCRACKER-com/checkup/releases/download/client-v0.5.92/nutclient-0.5.92.jar"
 notesEn: "- Open Pre-Beta test build: Closed-Beta gate removed — everyone can jump in and test right away!\n- New WRLD Client Launcher (0.5.96): official 16:9 update banners in the version picker, 7 supported versions (26.3, 26.2, 26.1.2, 1.21.11, 1.21.10, 1.21.8 & native 1.8.9), hidden NoRiskClient migration including Create modpacks, fixed whole-PC lag on server join, automatic Java/C2ME mod guard on 1.21.x.\n- New Ingame (0.5.92): directly clickable links inside Kick/Ban screens, cleanly placed Reconnect button, Emoji & GIF chat buttons on 26.3/26.2/26.1.2, 128 missing fonts/textures synced to 26.2 & 26.1.2, startup crash & 1.8 sneak fixed, cleaner Pause & Title screens with mod button styling, Friends chat & friend requests to any Minecraft player.\n- Report as many bugs as you can in #bugs — whoever reports the most bugs gets a reward at release!"
