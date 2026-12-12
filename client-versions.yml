@@ -7,7 +7,7 @@ betaJarUrl: "https://github.com/NUTCRACKER-com/checkup/releases/download/client-
 betaNotesEn: "- New: three menu styles World, Glass and Vanilla (mod menu → settings → menu style)"
 betaNotes: "- Neu: drei Menü-Styles World, Glass und Vanilla (Mod-Menü → Einstellungen → Menü-Style)"
 betaLatest: "0.5.90"
-changelogUrl: "https://laby.net/download"
+changelogUrl: "https://discord.com/channels/1552692175295217785/1553460931105656956/1581404212091293797"
 sha1: "4e778cac09aed29b8ef3286d88748d86d2a98028"
 jarUrl: "https://github.com/NUTCRACKER-com/checkup/releases/download/client-v0.5.95/nutclient-0.5.95.jar"
 notesEn: "- New round emote wheel with an animated player figure in every slot\n- WRLD+ TV: place it, rotate it, remote with queue, and a seat with a TV emote\n- Right Shift opens the menu with logo, \"Modules\" and HUD editing again\n- Crashes fixed: WRLD menu, crosshair settings and HUD editor from the title screen, More Culling with Sodium\n- Smoother: much lighter coins menu, faster launcher start, emote figures stay visible at high FPS\n- Reworked menus, new notifications, friend requests and new languages (Chinese, Japanese, Korean, Russian, Portuguese)\n- Launcher: new design for worlds, instances and content, account import and many sign-in fixes\n- Mouse Tweaks and aim assist removed (servers treat them as cheats)"
