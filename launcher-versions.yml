@@ -1,16 +1,22 @@
-notesEs: "- Televisor (26.3): la pantalla queda fija en el mundo, con imagen previa y título\n- Sentarse frente al televisor vuelve a responder a la tecla indicada\n- El aviso ya no parpadea"
-notesFr: "- Télé (26.3) : l’écran reste fixe dans le monde, avec une image d’aperçu et le titre\n- S’asseoir devant la télé réagit de nouveau à la touche affichée\n- La bulle d’aide ne clignote plus"
-changelogUrl: "https://discord.com/channels/1552692175295217785/1553460931105656956/1581754011558744206"
-notesEn: "- TV (26.3): the screen stays fixed in the world, with a preview picture and title\n- Sitting down in front of the TV reacts to the shown key again\n- The hint box no longer flickers"
-latest: "0.5.100"
+notesEs: "- Cierre corregido: una actualización ya no sustituye el archivo del mod mientras el juego está abierto\n- Corregido un cierre al cargar las fuentes (Minecraft 26.1.2 a 26.3)"
+notesFr: "- Plantage corrigé : une mise à jour ne remplace plus le fichier du mod pendant le jeu\n- Plantage au chargement des polices corrigé (Minecraft 26.1.2 à 26.3)"
+changelogUrl: "https://laby.net/download"
+notesEn: "- Crash fixed: an update no longer replaces the mod file while the game is running\n- Fixed a crash while loading fonts (Minecraft 26.1.2 to 26.3)"
+latest: "0.5.101"
 minSupported: "0.1.0"
 releasesRepo: "NUTCRACKER-com/checkup"
-notes: "- Fernseher (26.3): Bildschirm steht fest im Raum, mit Vorschaubild und Titel\n- Hinsetzen vor dem Fernseher reagiert wieder auf die angezeigte Taste\n- Die Hinweis-Box flackert nicht mehr"
+notes: "- Absturz behoben: Ein Update ersetzt die Mod-Datei nicht mehr, während das Spiel läuft\n- Absturz beim Laden der Schriften behoben (Minecraft 26.1.2 bis 26.3)"
 
 # Alle Versionen, neueste zuerst. Erscheinen im Launcher unter
 # Einstellungen -> Version als auswählbare Liste (Downgrade/Pin auf eine
 # bestimmte Version, nicht nur "immer neueste").
 versions:
+  - version: "0.5.101"
+    date: "2026-12-13"
+    notes: "- Absturz behoben: Ein Update ersetzt die Mod-Datei nicht mehr, während das Spiel läuft\n- Absturz beim Laden der Schriften behoben (Minecraft 26.1.2 bis 26.3)"
+    notesEn: "- Crash fixed: an update no longer replaces the mod file while the game is running\n- Fixed a crash while loading fonts (Minecraft 26.1.2 to 26.3)"
+    notesFr: "- Plantage corrigé : une mise à jour ne remplace plus le fichier du mod pendant le jeu\n- Plantage au chargement des polices corrigé (Minecraft 26.1.2 à 26.3)"
+    notesEs: "- Cierre corregido: una actualización ya no sustituye el archivo del mod mientras el juego está abierto\n- Corregido un cierre al cargar las fuentes (Minecraft 26.1.2 a 26.3)"
   - version: "0.5.100"
     date: "2026-12-13"
     notes: "- Fernseher (26.3): Bildschirm steht fest im Raum, mit Vorschaubild und Titel\n- Hinsetzen vor dem Fernseher reagiert wieder auf die angezeigte Taste\n- Die Hinweis-Box flackert nicht mehr"
