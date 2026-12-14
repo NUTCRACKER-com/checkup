@@ -1,5 +1,14 @@
 [
  {
+  "client": "0.5.97",
+  "launcher": "0.5.101",
+  "date": "2026-12-14",
+  "de": "- Absturz behoben: Ein Update ersetzt die Mod-Datei nicht mehr, während das Spiel läuft\n- Absturz beim Laden der Schriften behoben (Minecraft 26.1.2 bis 26.3)",
+  "en": "- Crash fixed: an update no longer replaces the mod file while the game is running\n- Fixed a crash while loading fonts (Minecraft 26.1.2 to 26.3)",
+  "fr": "- Plantage corrigé : une mise à jour ne remplace plus le fichier du mod pendant le jeu\n- Plantage au chargement des polices corrigé (Minecraft 26.1.2 à 26.3)",
+  "es": "- Cierre corregido: una actualización ya no sustituye el archivo del mod mientras el juego está abierto\n- Corregido un cierre al cargar las fuentes (Minecraft 26.1.2 a 26.3)"
+ },
+ {
   "client": "0.5.96",
   "launcher": "0.5.100",
   "date": "2026-12-13",
