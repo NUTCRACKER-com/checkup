@@ -1,3 +1,8 @@
+betaNotesEs: "- WRLD Client totalmente nuevo para 26.3, 26.2, 26.1.2, 1.21.11, 1.21.10 y 1.21.8\n- Inicio con lobby y tres diseños: Pixel, Cristal y WRLD\n- Grupo: consigue del líder los mods que faltan\n- Hotwire: inicia mods pequeños sin reiniciar"
+betaNotesFr: "- Tout nouveau WRLD Client pour 26.3, 26.2, 26.1.2, 1.21.11, 1.21.10 et 1.21.8\n- Accueil avec lobby et trois designs : Pixel, Verre et WRLD\n- Groupe : récupère les mods manquants du chef\n- Hotwire : lance de petits mods sans redémarrer"
+betaNotesEn: "- All-new WRLD Client for 26.3, 26.2, 26.1.2, 1.21.11, 1.21.10 and 1.21.8\n- Home with a lobby and three designs: Pixel, Glass and WRLD\n- Party: get missing mods from the leader\n- Hotwire: start small mods without a restart"
+betaNotes: "- Komplett neuer WRLD Client für 26.3, 26.2, 26.1.2, 1.21.11, 1.21.10 und 1.21.8\n- Home mit Lobby und drei Designs: Pixel, Glas und WRLD\n- Party: fehlende Mods vom Leader übernehmen\n- Hotwire: kleine Mods ohne Neustart starten"
+betaLatest: "0.5.102"
 notesEs: "- Cierre corregido: una actualización ya no sustituye el archivo del mod mientras el juego está abierto\n- Corregido un cierre al cargar las fuentes (Minecraft 26.1.2 a 26.3)"
 notesFr: "- Plantage corrigé : une mise à jour ne remplace plus le fichier du mod pendant le jeu\n- Plantage au chargement des polices corrigé (Minecraft 26.1.2 à 26.3)"
 changelogUrl: "https://discord.com/channels/1552692175295217785/1553460931105656956/1582031450746790031"
